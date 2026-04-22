@@ -11,7 +11,7 @@ This assignment uses **R** with reproducible dependencies via `renv`. It assumes
 
 - [ ] Make sure R (>= 4.5) is installed
 - [ ] Open the project from its root:
-  - RStudio users: open `bulk-rna-seq.Rproj`
+  - RStudio users: open `ageing_workshop.Rproj`
   - VS Code users: open the repository folder
 - [ ] Restore the environment:
 ```bash
