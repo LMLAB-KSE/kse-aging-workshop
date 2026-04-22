@@ -1,7 +1,7 @@
 # KSE - Bioinformatics & Ageing Workshop
 
 ## Introduction
-The goal of this workshop is to conduct bulk RNA-seq, single-cell RNA-seq and downstream analyses on datasets related to cellular senescence and ageing.
+The goal of this workshop is to conduct bulk RNA-seq and downstream analyses on datasets related to cellular senescence.
 
 ## Learning Objectives
 - Load and inspect bulk RNA-seq count and metadata tables in R.
