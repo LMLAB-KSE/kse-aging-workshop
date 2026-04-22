@@ -1,0 +1,7 @@
+{
+  "r.useRenvLibPath": true,
+  "r.session.viewers.viewColumn": {
+    "view": "Two",
+    "helpPanel": "Two"
+  }
+}
