@@ -1,0 +1,12 @@
+# Bioconductor packages
+if (!requireNamespace("BiocManager", quietly = TRUE)) install.packages("BiocManager")
+BiocManager::install(c(
+  "DESeq2", "limma", "clusterProfiler", "enrichplot",
+  "org.Hs.eg.db", "biomaRt", "apeglm"
+), ask = FALSE, update = FALSE)
+
+# CRAN packages
+install.packages(c(
+  "ggplot2", "ggrepel", "pheatmap", "RColorBrewer",
+  "data.table", "ComplexUpset", "ggvenn", "msigdbr"
+))
